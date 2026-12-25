@@ -1,0 +1,2 @@
+# Keep archived research sources byte-identical for SHA256SUMS across checkouts.
+reference/** -text

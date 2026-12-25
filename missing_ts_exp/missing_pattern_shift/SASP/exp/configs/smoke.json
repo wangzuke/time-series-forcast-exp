@@ -1,0 +1,18 @@
+{
+  "final": false,
+  "horizon": 96,
+  "channels": [
+    "OT"
+  ],
+  "blocks": 4,
+  "stride": 97,
+  "hours": [
+    2
+  ],
+  "ridge": [
+    0.1
+  ],
+  "rho": [
+    1
+  ]
+}

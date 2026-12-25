@@ -1,0 +1,4 @@
+exp/data/
+exp/results/
+__pycache__/
+*.pyc
